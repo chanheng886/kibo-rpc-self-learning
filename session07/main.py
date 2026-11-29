@@ -39,5 +39,11 @@ print(f"Delta R: {delta_r}\n")
 print(f"Distance: {dis:.4} m")
 
 
-angles = eula_to_quaternion(np.radians(0), np.radians(30), np.radians(45))
+angles = eula_to_quaternion(np.radians(0), np.radians(-30), np.radians(45))
 print(f"Compound Pitch & Yaw: {angles}")
+
+waypoint1 = [10.2, -4.0, 4.8]
+waypoint2 = [11.4, -3.5, 5.3]
+delta_r, dis = eular_distance(waypoint1, waypoint2)
+print(f"Delta R: {delta_r}\n")
+print(f"Distance: {dis:.3f}m")
