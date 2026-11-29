@@ -37,3 +37,7 @@ current_position, target_position = [10.5, -4.2, 5.1], [11.2, -3.8, 4.6]
 delta_r, dis = eular_distance(current_position, target_position)
 print(f"Delta R: {delta_r}\n")
 print(f"Distance: {dis:.4} m")
+
+
+angles = eula_to_quaternion(np.radians(0), np.radians(30), np.radians(45))
+print(f"Compound Pitch & Yaw: {angles}")
