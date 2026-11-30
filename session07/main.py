@@ -14,7 +14,7 @@ def eula_to_quaternion(roll, pitch, yaw):
 
 def validate_quaternion(q, tolerance = 1e-6):
     qw, qx, qy, qz = q
-    norm_sq = qw**2 + qz**2 + qy**2 + qz**2
+    norm_sq = qw**2 + qx**2 + qy**2 + qz**2
     assert(
         abs(norm_sq - 1.0) < tolerance), f"Quaternion nrom validation failed Got ||q|| = {norm_sq:.8f}"
     return True
